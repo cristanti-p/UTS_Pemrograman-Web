@@ -1,12 +1,14 @@
 <?php
-$host = "localhost";
-$dbname = "grivdb"; // ini nama database yang baru kamu buat
-$user = "postgres";
-$password = "01101979"; // password user postgres kamu
+$host = "localhost";          
+$dbname = "databaseweb";     
+$user = "postgres";         
+$password = "01101979";       
 
 $conn = pg_connect("host=$host dbname=$dbname user=$user password=$password");
 
 if (!$conn) {
-    die("Koneksi gagal: " . pg_last_error($conn));
+    die("Koneksi gagal: " . pg_last_error());
+} else {
+    echo "Koneksi berhasil!";
 }
 ?>

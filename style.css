@@ -104,22 +104,22 @@ nav.scrolled button {
 
 /* HOME */
 .hero {
-  background-image: url("../img/bg.jpg");
+  background-image: url("img/bg.jpg");
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center calc(50% - 50px);
   color: white;
   text-align: center;
-  padding: 120px 20px 80px;  
+  padding: 120px 20px 80px;
   position: relative;
   z-index: 1;
   margin-top: -80px;
   min-height: 100vh;
 
-  display: flex;                  
-  flex-direction: column;         
-  justify-content: center;        
-  align-items: center;             
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
 }
 
 .hero::before {
@@ -129,6 +129,7 @@ nav.scrolled button {
   left: 0;
   right: 0;
   bottom: 0;
+  background: rgba(0, 0, 0, 0.25);
   z-index: -1;
 }
 
